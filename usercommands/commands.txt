@@ -1,0 +1,14 @@
+terminal 1 :
+cd neuralguard-ai(if u already in skip)
+venv\Scripts\activate       
+cd training
+python train_all.py
+
+terminal2:
+cd backend(if u already in skip)
+pip install uvicorn fastapi
+python -m uvicorn main:app --reload --port 8000
+
+terminal3:
+cd frontend
+npm run dev
